@@ -1,0 +1,25 @@
+{
+  "name": "smart-uoitc",
+  "version": "1.0.0",
+  "description": "Smart UOITC is a comprehensive productivity suite for the University of Information Technology and Communications. It features an intelligent AI Document Scanner with automatic edge detection, perspective correction, and offline capabilities. Generate official university documents in seconds using AI templates, manage your files in a secure Document Store, and collaborate with colleagues through a built-in workflow system for sending, signing, and tracking documents. The platform also includes real-time messaging and seamless Google Drive integration for a complete digital workflow solution.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node --check server.js && node --check index.js && node --check App.js && node --check services/geminiService.js && node --check services/geminiDocgenService.js && node --check components/ChatbotApp.js",
+    "lint": "node --check server.js && node --check index.js && node --check App.js && node --check services/geminiService.js && node --check services/geminiDocgenService.js && node --check components/ChatbotApp.js && node --check sw.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.19.2",
+    "fs-extra": "^11.2.0",
+    "google-auth-library": "^9.11.0",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.3",
+    "uuid": "^9.0.1",
+    "web-push": "^3.6.0",
+    "ws": "^8.17.0"
+  }
+}

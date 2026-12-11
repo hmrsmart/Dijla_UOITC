@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart UOITC</title>
+    <meta name="description" content="Smart UOITC is a comprehensive productivity suite for the University of Information Technology and Communications. It features an intelligent AI Document Scanner with automatic edge detection, perspective correction, and offline capabilities. Generate official university documents in seconds using AI templates, manage your files in a secure Document Store, and collaborate with colleagues through a built-in workflow system for sending, signing, and tracking documents. The platform also includes real-time messaging and seamless Google Drive integration for a complete digital workflow solution." />
+    <meta property="og:title" content="Smart UOITC" />
+    <meta property="og:description" content="Smart UOITC is a comprehensive productivity suite for the University of Information Technology and Communications. It features an intelligent AI Document Scanner with automatic edge detection, perspective correction, and offline capabilities. Generate official university documents in seconds using AI templates, manage your files in a secure Document Store, and collaborate with colleagues through a built-in workflow system for sending, signing, and tracking documents. The platform also includes real-time messaging and seamless Google Drive integration for a complete digital workflow solution." />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- iOS PWA Tags -->
+    <link rel="apple-touch-icon" href="/uoitc-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Smart UOITC" />
+    
+    <link rel="stylesheet" href="/styles.css">
+    <script async src="https://docs.opencv.org/4.9.0/opencv.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              // Using high-quality system fonts for offline reliability
+              cairo: ['"Segoe UI"', 'Tahoma', 'Geneva', 'Verdana', 'sans-serif'],
+              amiri: ['"Times New Roman"', 'serif'],
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              pulse: {
+                '0%, 100%': { opacity: '1' },
+                '50%': { opacity: '.5' },
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'pulse': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "vite": "https://aistudiocdn.com/vite@^7.1.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.0.3",
+    "@react-oauth/google": "https://aistudiocdn.com/@react-oauth/google@^0.12.2",
+    "url": "https://aistudiocdn.com/url@^0.11.4"
+  }
+}
+</script>
+
+<style>
+    body {
+        /* Fallback stack optimized for Arabic and system UI */
+        font-family: "Segoe UI", "Tahoma", "Cairo", sans-serif;
+    }
+    .font-amiri { 
+        font-family: "Amiri", "Times New Roman", serif; 
+    }
+    /* Custom scrollbar for Webkit browsers */
+    /* Light Mode Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9; /* slate-100 */
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1; /* slate-300 */
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8; /* slate-400 */
+    }
+
+    /* Dark Mode Scrollbar */
+    .dark ::-webkit-scrollbar-track {
+      background: #1e293b; /* slate-800 */
+    }
+    .dark ::-webkit-scrollbar-thumb {
+      background: #475569; /* slate-600 */
+    }
+    .dark ::-webkit-scrollbar-thumb:hover {
+      background: #64748b; /* slate-500 */
+    }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white dark:bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.js"></script>
+</body>
+</html>

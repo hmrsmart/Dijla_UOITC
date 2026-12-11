@@ -1,0 +1,25 @@
+{
+  "short_name": "Smart UOITC",
+  "name": "Smart UOITC",
+  "description": "Smart UOITC is a comprehensive productivity suite for the University of Information Technology and Communications. It features an intelligent AI Document Scanner with automatic edge detection, perspective correction, and offline capabilities. Generate official university documents in seconds using AI templates, manage your files in a secure Document Store, and collaborate with colleagues through a built-in workflow system for sending, signing, and tracking documents. The platform also includes real-time messaging and seamless Google Drive integration for a complete digital workflow solution.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1f2937",
+  "background_color": "#111827"
+}
